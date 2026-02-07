@@ -1,0 +1,12 @@
+:root {
+  --accent-color: #565adb;
+  --light-color: #eee;
+  --white-color: #fff;
+  --border-color: #ddd;
+  --dark-color: #333;
+  --main-alpha-color: #09040ad0;
+  --secondary-font: "Protest Guerrilla", sans-serif;
+  --primary-font: "Montserrat", sans-serif;
+  --container-width: 80rem;
+  --static-height: 5rem;
+}
